@@ -57,30 +57,30 @@
       "size": 105176,
       "sha256": "69c2a477147c1a1bf2195942ef4b899f1e33617cab780e083527b19f267effb1"
     },
-    "ab-tmux-3.5a-hf9bef72_4.conda": {
+    "ab-tmux-3.5a-hf9bef72_5.conda": {
       "arch": "x86_64",
-      "build": "hf9bef72_4",
-      "build_number": 4,
+      "build": "hf9bef72_5",
+      "build_number": 5,
       "depends": [
         "libevent",
         "ncurses",
         "libgcc >=14",
         "ncurses >=6.6,<7.0a0",
-        "libevent >=2.1.12,<2.1.13.0a0"
+        "libevent >=2.1.13,<2.1.14.0a0"
       ],
       "license": "ISC",
       "name": "ab-tmux",
       "platform": "linux",
       "subdir": "linux-64",
-      "timestamp": 1792732908103,
+      "timestamp": 1797142888618,
       "version": "3.5a",
-      "size": 1723448,
-      "sha256": "4dd0dc8bdefe7f3adae9d5dc110c187b01d83208225bef4b9c7b14ba40f229b3"
+      "size": 1722881,
+      "sha256": "54340eec04022e62d61f9dff805ad364d508e13ac6b73323b75d39d37287e665"
     },
-    "ab-emacs-31.0.50-h2c165bd_14.conda": {
+    "ab-emacs-31.0.50-h2c165bd_15.conda": {
       "arch": "x86_64",
-      "build": "h2c165bd_14",
-      "build_number": 14,
+      "build": "h2c165bd_15",
+      "build_number": 15,
       "depends": [
         "binutils",
         "gmp",
@@ -92,24 +92,24 @@
         "zlib",
         "libstdcxx >=14",
         "libgcc >=14",
-        "mpc >=1.4.1,<2.0a0",
+        "mpfr >=4.2.2,<5.0a0",
         "libsqlite >=3.55.0,<4.0a0",
+        "gnutls >=3.8.13,<3.9.0a0",
+        "libtree-sitter >=0.26.13,<0.27.0a0",
+        "ncurses >=6.6,<7.0a0",
+        "libxml2-16 >=2.15.4",
         "libzlib >=1.3.2,<2.0a0",
         "gmp >=6.3.0,<7.0a0",
-        "libxml2-16 >=2.15.4",
-        "libtree-sitter >=0.26.13,<0.27.0a0",
-        "gnutls >=3.8.13,<3.9.0a0",
-        "mpfr >=4.2.2,<5.0a0",
-        "ncurses >=6.6,<7.0a0"
+        "mpc >=1.4.1,<2.0a0"
       ],
       "license": "GPL-3.0-only",
       "name": "ab-emacs",
       "platform": "linux",
       "subdir": "linux-64",
-      "timestamp": 1796776066357,
+      "timestamp": 1797142104524,
       "version": "31.0.50",
-      "size": 91439901,
-      "sha256": "b60915e5a2c60aabadbe3ff51f410cf8d555ab348537a34b30d12b71fe171880"
+      "size": 91452886,
+      "sha256": "18543d6a7f996eaee422f6a7fb8f67238993a6931fb207290163f46fc4359be6"
     }
   },
   "removed": [],
